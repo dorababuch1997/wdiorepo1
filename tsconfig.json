@@ -12,7 +12,8 @@
             "node",
             "@wdio/globals/types",
             "expect-webdriverio",
-            "@wdio/cucumber-framework"
+            "@wdio/cucumber-framework",
+            "@wdio/visual-service"
         ],
         "skipLibCheck": true,
         "noEmit": true,
@@ -25,4 +26,5 @@
         "noUnusedParameters": true,
         "noFallthroughCasesInSwitch": true
     }
-}
+    
+}   
